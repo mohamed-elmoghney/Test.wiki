@@ -1,0 +1,2 @@
+### What is it?
+OpenWork® Is an open way of working that should apply to teams working in cooperation between humans and machines, free to use and we're working on a model to make it free to exam and certify.
