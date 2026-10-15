@@ -1,0 +1,1 @@
+The anchor that holds everything from above is the human worker’s mentality, morals and talent.
