@@ -11,7 +11,7 @@ Where you create your product/s and service/s.
 ### 4. ❓Support Stage: 
 Where you support your product/s and service/s.
 
-# C) 🪜OpenWork® Phases:-
+# C) 🏁OpenWork® Phases:-
 ### 1. 🔂Phase #1: Kickoff Phase
 Occurs 1 time per each stage.
 ### 2. 📆Phase #2: Preparation Phase
