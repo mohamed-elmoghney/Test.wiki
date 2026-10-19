@@ -38,4 +38,5 @@ You choose to apply fully when you’re starting your business or transform to w
 You choose to apply fully when you’re starting your business or transform to when you’re already started.
 ### 6. 🧱Component #6: 👷Workers🤖
 6.1 👷Human Workers
+
 6.2 🤖Machine Workers
