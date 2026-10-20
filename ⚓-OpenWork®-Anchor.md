@@ -38,7 +38,7 @@ Help Machine in its task. Understand the technical scope of the machine and can 
 4. 🤖 The Lazy: Registration advisor
 5. 🤥The Oracle: I know it all I know that I know that I know everything and everyone at my surroundings needs to know it. I’ll make things to prove that I know everything and even without any purpose or agenda in mind. I’ll that for Agenda too, I’ll confuse you big.
 
-### 6. Human Mentality Outcome Benefits to Organization
+### 6. ⚓ OpenWork® Anchor Outcome Benefits to Organization
 1. ✅ Actionable: Takes immediate actions
 2. 🔁 Speed: Speed of development is key, reuse every element and use every resource that makes you faster.
 3. 🤝Unbiased feedback: Receive feedback from trusted sources and give it as a trusted source, that feedback trust comes from being unbiased and fair at all time and resist your personal interest. No Backbiting No Gossip Don’t talk about colleagues to make them lose face and reputation, don’t be 2 faced or more, don’t say words that have multiple meanings.
