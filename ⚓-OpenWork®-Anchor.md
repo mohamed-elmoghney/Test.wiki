@@ -20,12 +20,12 @@ Better hiring accuracy: multiple interviewing reduces mistakes
 Stronger culture: aligned mentality and behavior across teams
 Higher performance: talent matched to the right work
 Lower risk: fewer costly mismatches and ethical failures
-=====================
+
 The anchor that holds everything from above is the human worker’s mentality, morals and talent.
 What is OpenWork Anchor? The anchor that holds everything from above is the human worker’s mentality, morals and talent.
 🦸Why the top human quality is required and how the machine can identify it through multiple interviewing.
 Human Moral, Mentality, Behavior & Talent Outcome Benefits to Organization.
-=======================
+
 ### 1. ⚓Anchor 1: Human Moral Haves.
 1. ✋Honest: Decide Work Cycle duration and dates
 2. 🙏Respectful: Show respect with human worker even if it’s just acting.
