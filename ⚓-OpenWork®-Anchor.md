@@ -47,4 +47,4 @@ Help Machine in its task. Understand the technical scope of the machine and can 
 Guide Customer: 
 Follow Customer: 
 6. 👷 Team Work: For startup for running organization, Founder
-👷 Multicultural: Team: You choose to apply fully when you’re starting your, Teams: You choose to apply fully when you’re starting your.
+🌍 Multicultural: Team: You choose to apply fully when you’re starting your, Teams: You choose to apply fully when you’re starting your.
