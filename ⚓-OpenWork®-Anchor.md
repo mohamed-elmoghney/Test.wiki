@@ -1,4 +1,3 @@
-# ⚓ OpenWork® Anchor:
 The anchor that holds everything from above is the human worker’s mentality, morals and talent.
 What is OpenWork Anchor? The anchor that holds everything from above is the human worker’s mentality, morals and talent.
 🦸Why the top human quality is required and how the machine can identify it through multiple interviewing.
