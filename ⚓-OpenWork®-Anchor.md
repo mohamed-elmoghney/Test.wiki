@@ -46,5 +46,5 @@ Help Machine in its task. Understand the technical scope of the machine and can 
 5. 📊 Happy Customer: I imagine the possible with my customer and make it happen and the impossible and share it’s application probabilities.
 Guide Customer: 
 Follow Customer: 
-6. 👷 Team Work: For startup for running organization, Founder
-🌍 Multicultural: Team: You choose to apply fully when you’re starting your, Teams: You choose to apply fully when you’re starting your.
+6. 👷Team Work: For startup for running organization, Founder
+7. 🌍Multicultural: Team: You choose to apply fully when you’re starting your, Teams: You choose to apply fully when you’re starting your.
