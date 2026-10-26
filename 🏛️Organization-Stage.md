@@ -24,5 +24,6 @@ Customer Join Achieved
 Goal Achieved Actual
 Strategy Achieved Actual
 Financial Control Financial status Check:
-# 6. 🔧Delivery Setup Phase
+# 6. 🔧Improvement Phase
+Delivery Setup 
 Organization Improvement Organization's Team Feedback:
