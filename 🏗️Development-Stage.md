@@ -1,11 +1,20 @@
 # 1. 🔂Kickoff Phase
 Business Development Targets Setup Check
-🤝Workshops
-✅Checks
-🔁Work Cycle
+Work Component
+1. 🤝Workshops
 👷Workshop Mentor
 👷Attendees
-🧩Produced Work Element	
+2. ✅Work checks
+3. 🔁Work cycles
+4. 🧩Work Elements 
+4.1🧩Produced Work Element
+
+
+Workers:-
+👷Human Workers
+🤖Machine Workers
+
+
 🗃️Work Container
 # 2. 📆Preparation Phase
 Business Development Opportunities Check
