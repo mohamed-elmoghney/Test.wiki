@@ -1,15 +1,12 @@
 # 1. 🔂Kickoff Phase
 Business Development Targets Setup Check
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--></style>
-🤝Workshops | ✅Checks | 🔁Work Cycle | 👷Workshop Mentor | 👷Attendees | 🧩Produced Work Element | 🗃️Work Container
--- | -- | -- | -- | -- | -- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
+🤝Workshops
+✅Checks
+🔁Work Cycle
+👷Workshop Mentor
+👷Attendees
+🧩Produced Work Element	
+🗃️Work Container
 # 2. 📆Preparation Phase
 Business Development Opportunities Check
 # 3. 📅Planning Phase
