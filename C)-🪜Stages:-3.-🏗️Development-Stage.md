@@ -1,4 +1,4 @@
-# 1. 🏗️Development Stage>🔂Kickoff Phase
+# 1. 🏗️Development Stage > Phases: 1.🏁 Phases: 🔂Kickoff Phase
 Business Development Targets Setup Check
 Work Components:-
 ### 1. 🏗️Development Stage>🔂Kickoff Phase>🤝Workshops Component:
@@ -40,7 +40,7 @@ Work Components:-
 
 ***
 
-# 2. 📆Preparation Phase
+# 1. 🏗️Development Stage > Phases: 2.🏁 Phases: 📆Preparation Phase
 Business Development Opportunities Check
 # 3. 📅Planning Phase
 Opportunity Approach final List
