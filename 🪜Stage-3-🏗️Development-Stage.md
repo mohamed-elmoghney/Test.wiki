@@ -34,15 +34,15 @@ Work Components:-
 
 ***
 
-### 🧱 Component 2 ✅Work checks Component
-1. ✅Work checks 1 Skill Ready
-1. ✅Work checks 2 Cost Ready
-1. ✅Work checks 3 Product Evolution Ready.
-1. ✅Work checks 4 Interfaces Ready
+## 🧱 Component 2 ✅Work checks Component
+### ✅Work checks 1 Skill Ready
+### ✅Work checks 2 Cost Ready
+### ✅Work checks 3 Product Evolution Ready.
+### ✅Work checks 4 Interfaces Ready
 
 ***
 
-### 🧱 Component 3 🔁Work cycles Component
+## 🧱 Component 3 🔁Work cycles Component
 
 ***
 
@@ -51,11 +51,11 @@ Work Components:-
 
 ***
 
-###  🧱 Component 5 📊Work Report Component
+##  🧱 Component 5 📊Work Report Component
 
 ***
 
-### 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 6 👷🤖Workers Component
 6.1 👷Human Workers
 6.2 🤖Machine Workers
 
@@ -64,12 +64,12 @@ Work Components:-
 ***
 
 # 🏁 Phases 2 📆Preparation Phase
-### 🧱Component 1 🤝Workshops Component
+## 🧱Component 1 🤝Workshops Component
 
 
 ***
 
-### 🧱 Component 2 ✅Work checks Component
+## 🧱 Component 2 ✅Work checks Component
 > 1. Skill Ready
 > 2. Cost Ready
 > 3. Product Evolution Ready.
@@ -77,32 +77,32 @@ Work Components:-
 
 ***
 
-### 🧱 Component 3 🔁Work cycles Component
+## 🧱 Component 3 🔁Work cycles Component
 
 ***
 
-###  🧱 Component 4 🧩Work Elements Component
+##  🧱 Component 4 🧩Work Elements Component
 4.1🧩Produced Work Element
 
 ***
 
-###  🧱 Component 5 📊Work Report Component
+##  🧱 Component 5 📊Work Report Component
 
 ***
 
-### 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 6 👷🤖Workers Component
 6.1 👷Human Workers
 6.2 🤖Machine Workers
 
 ***
 
 # 🏁 Phases 3 📅Planning Phase
-### 🧱Component 1 🤝Workshops Component
+## 🧱Component 1 🤝Workshops Component
 
 
 ***
 
-### 🧱 Component 2 ✅Work checks Component
+## 🧱 Component 2 ✅Work checks Component
 > 1. Skill Ready
 > 2. Cost Ready
 > 3. Product Evolution Ready.
@@ -110,32 +110,32 @@ Work Components:-
 
 ***
 
-### 🧱 Component 3 🔁Work cycles Component
+## 🧱 Component 3 🔁Work cycles Component
 
 ***
 
-###  🧱 Component 4 🧩Work Elements Component
+##  🧱 Component 4 🧩Work Elements Component
 4.1🧩Produced Work Element
 
 ***
 
-###  🧱 Component 5 📊Work Report Component
+##  🧱 Component 5 📊Work Report Component
 
 ***
 
-### 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 6 👷🤖Workers Component
 6.1 👷Human Workers
 6.2 🤖Machine Workers
 
 ***
 
 # 🏁 Phases 4 ⚙️Development Phase
-### 🧱Component 1 🤝Workshops Component
+## 🧱Component 1 🤝Workshops Component
 
 
 ***
 
-### 🧱 Component 2 ✅Work checks Component
+## 🧱 Component 2 ✅Work checks Component
 > 1. Skill Ready
 > 2. Cost Ready
 > 3. Product Evolution Ready.
@@ -147,16 +147,16 @@ Work Components:-
 
 ***
 
-###  🧱 Component 4 🧩Work Elements Component
+##  🧱 Component 4 🧩Work Elements Component
 4.1🧩Produced Work Element
 
 ***
 
-###  🧱 Component 5 📊Work Report Component
+##  🧱 Component 5 📊Work Report Component
 
 ***
 
-### 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 6 👷🤖Workers Component
 6.1 👷Human Workers
 6.2 🤖Machine Workers
 
@@ -165,12 +165,12 @@ Work Components:-
 
 Making OUT become IN Opportunity
 # 🏁 Phases 5 📦Delivery Phase
-### 🧱Component 1 🤝Workshops Component
+## 🧱Component 1 🤝Workshops Component
 
 
 ***
 
-### 🧱 Component 2 ✅Work checks Component
+## 🧱 Component 2 ✅Work checks Component
 > 1. Skill Ready
 > 2. Cost Ready
 > 3. Product Evolution Ready.
@@ -178,32 +178,32 @@ Making OUT become IN Opportunity
 
 ***
 
-### 🧱 Component 3 🔁Work cycles Component
+## 🧱 Component 3 🔁Work cycles Component
 
 ***
 
-###  🧱 Component 4 🧩Work Elements Component
+##  🧱 Component 4 🧩Work Elements Component
 4.1🧩Produced Work Element
 
 ***
 
-###  🧱 Component 5 📊Work Report Component
+##  🧱 Component 5 📊Work Report Component
 
 ***
 
-### 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 6 👷🤖Workers Component
 6.1 👷Human Workers
 6.2 🤖Machine Workers
 
 ***
 
 # 🏁 Phases 6 🔧Improvement Phase
-### 🧱Component 1 🤝Workshops Component
+## 🧱Component 1 🤝Workshops Component
 
 
 ***
 
-### 🧱 Component 2 ✅Work checks Component
+## 🧱 Component 2 ✅Work checks Component
 > 1. Skill Ready
 > 2. Cost Ready
 > 3. Product Evolution Ready.
@@ -211,19 +211,19 @@ Making OUT become IN Opportunity
 
 ***
 
-### 🧱 Component 3 🔁Work cycles Component
+## 🧱 Component 3 🔁Work cycles Component
 
 ***
 
-###  🧱 Component 4 🧩Work Elements Component
+##  🧱 Component 4 🧩Work Elements Component
 4.1🧩Produced Work Element
 
 ***
 
-###  🧱 Component 5 📊Work Report Component
+##  🧱 Component 5 📊Work Report Component
 
 ***
 
-### 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 6 👷🤖Workers Component
 6.1 👷Human Workers
 6.2 🤖Machine Workers
