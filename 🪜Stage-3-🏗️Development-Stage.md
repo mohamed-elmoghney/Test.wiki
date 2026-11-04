@@ -21,16 +21,16 @@ Needed skills to fulfill customer need:-
 1. Needed Technology/Work stack review. 
 1. Hiring: Need Human & Machine. 2.8. Training Need.
 ### 🤝Workshop 4 Development Cost Kickoff:- 
-3. Product Evolution Work Element:- 
-3.1. 1st Product Evolution ""Roadmap"" Work Element: Collection of all needed Customer Need work elements in dependency synchronization including all technical and business work.
-3.2. 1st Budget Work Element
+Product Evolution Work Element:- 
+1. 1st Product Evolution ""Roadmap"" Work Element: Collection of all needed Customer Need work elements in dependency synchronization including all technical and business work.
+1. 1st Budget Work Element
 ### 🤝Workshop 5. Development Interface Kickoff:- 
-4. Know Your Customer:- 4.1. External Customer: Company, government, etc. Any thing out of this working organization. 
-4.2. Internal Customer: Another team department any entity that is within the same organization. 
-4.3. Company. 4.4. Entity. 
-4.5. People: the people represent the customer with their names and titles and complete profile and functions. 
-4.6. Interfaces: this working organization customer interface interfacing the customer and who to who having a spoc per each. 
-4.7. Attendees: 👷Workshop Human Worker👷Workshop Mentor, 👷Workshop Attendees and 🤖Workshop Machine Workers.
+1. Know Your Customer:- 4.1. External Customer: Company, government, etc. Any thing out of this working organization. 
+1. Internal Customer: Another team department any entity that is within the same organization. 
+1. Company. 4.4. Entity. 
+1. People: the people represent the customer with their names and titles and complete profile and functions. 
+1. Interfaces: this working organization customer interface interfacing the customer and who to who having a spoc per each. 
+1. Attendees: 👷Workshop Human Worker👷Workshop Mentor, 👷Workshop Attendees and 🤖Workshop Machine Workers.
 
 ***
 
