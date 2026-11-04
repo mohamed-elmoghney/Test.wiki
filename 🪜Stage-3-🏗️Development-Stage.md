@@ -43,16 +43,18 @@ Work Components:-
 ***
 
 ## 🧱 Component 3 🔁Work cycles Component
+### 🔁Product Evolution Work Cycle
 
 ***
 
-###  🧱 Component 4 🧩Work Elements Component
-4.1🧩Produced Work Element
+##  🧱 Component 4 🧩Work Elements Component
+### 🧩Produced Work Element
 
 ***
 
 ##  🧱 Component 5 📊Work Report Component
-
+### 📊Customer
+### 📊Cost
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
