@@ -12,7 +12,7 @@ Work Components:-
 1. Change certain Existing Customer Need Work Element. 
 1. Cancel certain Existing Customer Need Work Element.
 ### 🤝Workshop 3 Development Skills Kickoff:- 
-1. Needed skills to fulfill customer need:- 
+Needed skills to fulfill customer need:- 
 1. Needed human resources and assignation. 
 1. Needed Open Source Resources. 
 1. Needed Organization reuse of ready made product parts. 
