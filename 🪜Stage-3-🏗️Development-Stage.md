@@ -3,9 +3,9 @@ Business Development Targets Setup Check
 Work Components:-
 ##  🧱Component 1 🤝Workshops Component
 ### 🤝Workshop 1. Customer Kickoff Workshops:- 
-Customer Need Collection. 
-Collect and review all prioritized Customer needs. 
-Gap between customer need elements and skills/capabilities of the organization at kickoff.
+1. Customer Need Collection. 
+1. Collect and review all prioritized Customer needs. 
+1. Gap between customer need elements and skills/capabilities of the organization at kickoff.
 ### 🤝Workshop 2 Development Kickoff:- 
 1. Customer Need Update Review. 
 1.1. New Customer Need Work Element. 
