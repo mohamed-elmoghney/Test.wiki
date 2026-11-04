@@ -90,8 +90,8 @@ Know Your Customer:-
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
-6.1 👷Human Workers
-6.2 🤖Machine Workers
+### 👷Human Workers
+### 🤖Machine Workers
 
 ***
 
@@ -117,8 +117,8 @@ Know Your Customer:-
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
-6.1 👷Human Workers
-6.2 🤖Machine Workers
+### 👷Human Workers
+### 🤖Machine Workers
 
 ***
 
@@ -145,8 +145,8 @@ Know Your Customer:-
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
-6.1 👷Human Workers
-6.2 🤖Machine Workers
+### 👷Human Workers
+### 🤖Machine Workers
 
 ***
 
@@ -175,8 +175,8 @@ Making OUT become IN Opportunity
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
-6.1 👷Human Workers
-6.2 🤖Machine Workers
+### 👷Human Workers
+### 🤖Machine Workers
 
 ***
 
@@ -202,5 +202,5 @@ Making OUT become IN Opportunity
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
-6.1 👷Human Workers
-6.2 🤖Machine Workers
+### 👷Human Workers
+### 🤖Machine Workers
