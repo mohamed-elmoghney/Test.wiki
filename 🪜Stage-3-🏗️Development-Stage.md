@@ -1,4 +1,4 @@
-# 🏁 Phases 1 🔂Kickoff Phase
+# 🏁 Phase 1 🔂Kickoff Phase
 Business Development Targets Setup Check
 Work Components:-
 ##  🧱Component 1 🤝Workshops Component
@@ -68,7 +68,7 @@ Know Your Customer:-
 
 ***
 
-# 🏁 Phases 2 📆Preparation Phase
+# 🏁 Phases 📆Preparation Phase
 ## 🧱Component 1 🤝Workshops Component
 
 ***
@@ -95,7 +95,7 @@ Know Your Customer:-
 
 ***
 
-# 🏁 Phases 3 📅Planning Phase
+# 🏁 Phase 3 📅Planning Phase
 ## 🧱Component 1 🤝Workshops Component
 
 ***
@@ -122,7 +122,7 @@ Know Your Customer:-
 
 ***
 
-# 🏁 Phases 4 ⚙️Development Phase
+# 🏁 Phase 4 ⚙️Development Phase
 ## 🧱Component 1 🤝Workshops Component
 
 
@@ -150,7 +150,7 @@ Know Your Customer:-
 
 ***
 
-# 🏁 Phases 5 📦Delivery Phase
+# 🏁 Phase 5 📦Delivery Phase
 ## 🧱Component 1 🤝Workshops Component
 
 
@@ -178,7 +178,7 @@ Know Your Customer:-
 
 ***
 
-# 🏁 Phases 6 🔧Improvement Phase
+# 🏁 Phase 6 🔧Improvement Phase
 ## 🧱Component 1 🤝Workshops Component
 
 ***
