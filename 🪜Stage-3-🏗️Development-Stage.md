@@ -25,7 +25,8 @@ Product Evolution Work Element:-
 1. 1st Product Evolution ""Roadmap"" Work Element: Collection of all needed Customer Need work elements in dependency synchronization including all technical and business work.
 1. 1st Budget Work Element
 ### 🤝Workshop 5. Development Interface Kickoff:- 
-1. Know Your Customer:- 4.1. External Customer: Company, government, etc. Any thing out of this working organization. 
+Know Your Customer:- 
+1. External Customer: Company, government, etc. Any thing out of this working organization. 
 1. Internal Customer: Another team department any entity that is within the same organization. 
 1. Company. 4.4. Entity. 
 1. People: the people represent the customer with their names and titles and complete profile and functions. 
