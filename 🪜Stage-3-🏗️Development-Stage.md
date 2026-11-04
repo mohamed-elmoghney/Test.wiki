@@ -71,14 +71,9 @@ Know Your Customer:-
 # 🏁 Phases 2 📆Preparation Phase
 ## 🧱Component 1 🤝Workshops Component
 
-
 ***
 
 ## 🧱 Component 2 ✅Work checks Component
-> 1. Skill Ready
-> 2. Cost Ready
-> 3. Product Evolution Ready.
-> 4. Interfaces Ready
 
 ***
 
@@ -87,7 +82,6 @@ Know Your Customer:-
 ***
 
 ##  🧱 Component 4 🧩Work Elements Component
-4.1🧩Produced Work Element
 
 ***
 
