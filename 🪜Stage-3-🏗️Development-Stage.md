@@ -58,11 +58,12 @@ Work Components:-
 ***
 
 ## 🧱 Component 6 👷🤖Workers Component
-6.1 👷Human Workers
-6.2 🤖Machine Workers
+### 👷Human Workers
+### 🤖Machine Workers
 
 ***
-🗃️Work Container
+## 🧱 Component 7 🗃️Work Container
+
 ***
 
 # 🏁 Phases 2 📆Preparation Phase
