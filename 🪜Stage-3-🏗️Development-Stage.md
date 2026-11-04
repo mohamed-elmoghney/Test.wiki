@@ -150,8 +150,6 @@ Know Your Customer:-
 
 ***
 
-
-Making OUT become IN Opportunity
 # 🏁 Phases 5 📦Delivery Phase
 ## 🧱Component 1 🤝Workshops Component
 
