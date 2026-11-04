@@ -8,9 +8,9 @@ Work Components:-
 1. Gap between customer need elements and skills/capabilities of the organization at kickoff.
 ### 🤝Workshop 2 Development Kickoff:- 
 1. Customer Need Update Review. 
-1.1. New Customer Need Work Element. 
-1.2. Change certain Existing Customer Need Work Element. 
-1.3. Cancel certain Existing Customer Need Work Element.
+1. New Customer Need Work Element. 
+1. Change certain Existing Customer Need Work Element. 
+1. Cancel certain Existing Customer Need Work Element.
 ### 🤝Workshop 3 Development Skills Kickoff:- 
 2. Needed skills to fulfill customer need:- 
 2.1. Needed human resources and assignation. 
