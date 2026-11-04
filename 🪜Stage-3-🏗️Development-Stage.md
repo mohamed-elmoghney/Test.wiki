@@ -12,14 +12,14 @@ Work Components:-
 1. Change certain Existing Customer Need Work Element. 
 1. Cancel certain Existing Customer Need Work Element.
 ### 🤝Workshop 3 Development Skills Kickoff:- 
-2. Needed skills to fulfill customer need:- 
-2.1. Needed human resources and assignation. 
-2.2. Needed Open Source Resources. 
-2.3. Needed Organization reuse of ready made product parts. 
-2.4. Needed Machine and Ai resources and assignation. 
-2.5. Gap between customer need elements and skills/capabilities. 
-2.6. Needed Technology/Work stack review. 
-2.7. Hiring: Need Human & Machine. 2.8. Training Need.
+1. Needed skills to fulfill customer need:- 
+1. Needed human resources and assignation. 
+1. Needed Open Source Resources. 
+1. Needed Organization reuse of ready made product parts. 
+1. Needed Machine and Ai resources and assignation. 
+1. Gap between customer need elements and skills/capabilities. 
+1. Needed Technology/Work stack review. 
+1. Hiring: Need Human & Machine. 2.8. Training Need.
 ### 🤝Workshop 4 Development Cost Kickoff:- 
 3. Product Evolution Work Element:- 
 3.1. 1st Product Evolution ""Roadmap"" Work Element: Collection of all needed Customer Need work elements in dependency synchronization including all technical and business work.
