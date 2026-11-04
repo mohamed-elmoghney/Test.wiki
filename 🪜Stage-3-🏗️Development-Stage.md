@@ -35,10 +35,10 @@ Work Components:-
 ***
 
 ### 🧱 Component 2 ✅Work checks Component
-> 1. Skill Ready
-> 2. Cost Ready
-> 3. Product Evolution Ready.
-> 4. Interfaces Ready
+✅Work checks 1 Skill Ready
+✅Work checks 2 Cost Ready
+✅Work checks 3 Product Evolution Ready.
+✅Work checks 4 Interfaces Ready
 
 ***
 
