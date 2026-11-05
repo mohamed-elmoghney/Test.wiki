@@ -36,35 +36,37 @@ Know Your Customer:-
 
 ***
 
-## 🧱 Component 2 ✅Work checks Component
-### ✅Work checks 1 Skill Ready
-### ✅Work checks 2 Cost Ready
-### ✅Work checks 3 Product Evolution Ready.
-### ✅Work checks 4 Interfaces Ready
-
-***
-
-## 🧱 Component 3 🔁Work cycles Component
+## 🧱 Component 2 🔁Work cycles Component
 ### 🔁Product Evolution Work Cycle
 
 ***
 
-##  🧱 Component 4 🧩Work Elements Component
+##  🧱 Component 3 🧩Work Elements Component
 ### 🧩Produced Work Element
 
 ***
 
-##  🧱 Component 5 📊Work Report Component
+##  🧱 Component 4 📊Work Report Component
 ### 📊Customer
 ### 📊Cost
+
 ***
 
-## 🧱 Component 6 👷🤖Workers Component
+## 🧱 Component 5 👷Workers Component
 ### 👷Human Workers
 ### 🤖Machine Workers
 
 ***
-## 🧱 Component 7 🗃️Work Container
+
+## 🧱 Component 6 🗃️Work Container
+
+***
+
+## 🧱 Component 7 ✅Work checks Component
+### ✅Work checks 1 Skill Ready
+### ✅Work checks 2 Cost Ready
+### ✅Work checks 3 Product Evolution Ready.
+### ✅Work checks 4 Interfaces Ready
 
 ***
 
